@@ -1,9 +1,9 @@
 cask "suiteprojects-timesheets" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.3.6"
-  sha256 arm:   "da6d56e42e8fefa655ba961acf56dd08f777e9250653c4a7f023e18fa20b497f",
-         intel: "ee857c27eed48243712374381b079971e5ed4178cda0bbc2796b6479f55e9680"
+  version "0.3.7"
+  sha256 arm:   "887c40c4751e2878548ad212cf9a3ae9b3996d79cae15bac9a5ee1bde6acf4e1",
+         intel: "4ed22f9bc0ef943f0b6d9c57a74908a62381a912cd061467d2822f5e834d1dbb"
 
   url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v#{version}/suiteprojects-timesheets-darwin-#{arch}"
   name "SuiteProjects Timesheets MCP"
