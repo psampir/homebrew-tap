@@ -81,13 +81,12 @@ jobs:
               sys.exit(f"Formula file not found at {path}. Copy the formula template into the tap repository first.")
           text = open(path, encoding="utf-8").read()
           text, count = re.subn(
-              r'(?m)^(\s*version\s+")[^"]+(")',
+              r'(/download/v)[^/]+(/)',
               lambda m: m.group(1) + os.environ["VERSION"] + m.group(2),
               text,
-              count=1,
           )
-          if count != 1:
-              sys.exit("Expected exactly one version line in the formula.")
+          if count != 4:
+              sys.exit(f"Expected 4 versioned download urls in the formula, found {count}.")
           sha_jobs = [
               ("suiteprojects-timesheets-darwin-arm64", os.environ["DARWIN_ARM64_SHA"]),
               ("suiteprojects-timesheets-darwin-amd64", os.environ["DARWIN_AMD64_SHA"]),

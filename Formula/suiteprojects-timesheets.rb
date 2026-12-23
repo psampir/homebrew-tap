@@ -1,29 +1,28 @@
 class SuiteprojectsTimesheets < Formula
   desc "MCP server that fills SuiteProjects Pro timesheet drafts"
   homepage "https://github.com/psampir/suiteprojects-timesheets-mcp"
-  version "0.3.7"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v#{version}/suiteprojects-timesheets-darwin-arm64"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.7/suiteprojects-timesheets-darwin-arm64"
       sha256 "887c40c4751e2878548ad212cf9a3ae9b3996d79cae15bac9a5ee1bde6acf4e1"
     end
 
     on_intel do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v#{version}/suiteprojects-timesheets-darwin-amd64"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.7/suiteprojects-timesheets-darwin-amd64"
       sha256 "4ed22f9bc0ef943f0b6d9c57a74908a62381a912cd061467d2822f5e834d1dbb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v#{version}/suiteprojects-timesheets-linux-arm64"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.7/suiteprojects-timesheets-linux-arm64"
       sha256 "178df9a254b36b11fac6f355989a0e1e36ef9450ca84f0ba203d46f18a8415bd"
     end
 
     on_intel do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v#{version}/suiteprojects-timesheets-linux-amd64"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.7/suiteprojects-timesheets-linux-amd64"
       sha256 "41f42f4e8766e4b6ed0e1e3f3dc662629547667d229ee619d4c7cf2bde9e08d7"
     end
   end
@@ -32,6 +31,11 @@ class SuiteprojectsTimesheets < Formula
     os = OS.mac? ? "darwin" : "linux"
     arch = Hardware::CPU.arm? ? "arm64" : "amd64"
     bin.install "suiteprojects-timesheets-#{os}-#{arch}" => "suiteprojects-timesheets"
+  end
+
+  test do
+    output = shell_output("#{bin}/suiteprojects-timesheets not-a-command 2>&1", 1)
+    assert_match "Unknown command", output
   end
 
   def caveats
