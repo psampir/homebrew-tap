@@ -5,25 +5,25 @@ class SuiteprojectsTimesheets < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.10/suiteprojects-timesheets-darwin-arm64"
-      sha256 "58702ea3ccc0a50039b20b6d7ecbfd3d25a76a69ef8e1b19626c5a1e05ac9e03"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.11/suiteprojects-timesheets-darwin-arm64"
+      sha256 "1bc1a46ad78fe72f2758bd14f8b6088d2d335b0e8359e30b19019dd067581e49"
     end
 
     on_intel do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.10/suiteprojects-timesheets-darwin-amd64"
-      sha256 "e9f2417015a638a87fdb4dde43bf590584106b577f2f90a2e04fcb92d5806f5f"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.11/suiteprojects-timesheets-darwin-amd64"
+      sha256 "1275945e0875594d157cd7521b93eaf727e56d44abb24126c03b617b8ebec202"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.10/suiteprojects-timesheets-linux-arm64"
-      sha256 "264d911790c00d9131d90496174626a72285ec857c9d54ab4d5d302bc8de8afe"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.11/suiteprojects-timesheets-linux-arm64"
+      sha256 "7b2ee264a59079e7918f64ea93679a0cde535d109253fb8e561d10379b228436"
     end
 
     on_intel do
-      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.10/suiteprojects-timesheets-linux-amd64"
-      sha256 "48913f80d5a6311ad33f0946e56a6c0b898b9f4eeae9bcf41428517bdef75412"
+      url "https://github.com/psampir/suiteprojects-timesheets-mcp/releases/download/v0.3.11/suiteprojects-timesheets-linux-amd64"
+      sha256 "706b4a5fa284097c2f6a9f42f4b84f02dee555d77a2fe1abab37f5817e3269fb"
     end
   end
 
