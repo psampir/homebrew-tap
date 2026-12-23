@@ -33,11 +33,6 @@ class SuiteprojectsTimesheets < Formula
     bin.install "suiteprojects-timesheets-#{os}-#{arch}" => "suiteprojects-timesheets"
   end
 
-  test do
-    output = shell_output("#{bin}/suiteprojects-timesheets not-a-command 2>&1", 1)
-    assert_match "Unknown command", output
-  end
-
   def caveats
     <<~EOS
       Run suiteprojects-timesheets setup once. It extracts the browser extension to ~/.suiteprojects-mcp/extension and prints an MCP client snippet using this binary path.
@@ -46,4 +41,9 @@ class SuiteprojectsTimesheets < Formula
       If you previously installed the cask with the same name, run `brew uninstall --cask suiteprojects-timesheets` first if brew complains about the name, then install this formula.
     EOS
   end
+  test do
+    output = shell_output("#{bin}/suiteprojects-timesheets not-a-command 2>&1", 1)
+    assert_match "Unknown command", output
+  end
+
 end
