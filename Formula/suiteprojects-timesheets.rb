@@ -45,5 +45,4 @@ class SuiteprojectsTimesheets < Formula
     output = shell_output("#{bin}/suiteprojects-timesheets not-a-command 2>&1", 1)
     assert_match "Unknown command", output
   end
-
 end
